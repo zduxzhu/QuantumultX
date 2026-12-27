@@ -1,0 +1,7 @@
+#!name=SideStore DualWG Rules
+#!desc=SideStore dual-WireGuard loopback rules; requires SideStore-WG-A/B policies in the profile
+#!system=ios
+
+[Rule]
+IP-CIDR,10.7.0.1/32,SideStore-WG-A,no-resolve
+IP-CIDR,10.7.0.2/32,SideStore-WG-B,no-resolve
